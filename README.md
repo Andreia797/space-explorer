@@ -121,7 +121,7 @@ O website adapta-se automaticamente a diferentes tamanhos de ecrã:
 1. Fazer download ou clonar o projeto.
 
 ```bash
-git clone https://github.com/seu-utilizador/space-explorer.git
+git clone https://github.com/Andreia797/space-explorer.git
 ```
 
 2. Abrir a pasta do projeto.
